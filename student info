@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+        }
+
+        .box {
+            width: 400px;
+            background-color: white;
+            margin: auto;
+            margin-top: 50px;
+            padding: 20px;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        h3 {
+            color: gray;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <img src="https://i.pravatar.cc/150?img=5">
+
+        <h1>Lucky</h1>
+
+        <h3>B.Tech Student</h3>
+
+        <p><b>College:</b> Apollo University</p>
+
+        <p><b>Branch:</b> AI & Data Science</p>
+
+        <p><b>Year:</b> 2nd Year</p>
+
+        <p><b>Skills:</b> HTML, CSS, Python</p>
+
+        <p><b>Email:</b> lucky@gmail.com</p>
+
+        <button>View Profile</button>
+
+    </div>
+
+</body>
+
+</html>
